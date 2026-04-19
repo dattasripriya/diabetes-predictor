@@ -1,0 +1,1 @@
+web: python diabetes_build.py && gunicorn diabetes_app:app --bind 0.0.0.0:$PORT --timeout 120
